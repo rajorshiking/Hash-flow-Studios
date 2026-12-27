@@ -89,10 +89,11 @@ profile.people.forEach((member)=>{
  row.append(btn);
  q('#people').append(row)
 });
-if(cases.length){
- cases.forEach((obj)=>{let b=el('button',''),pic=el(obj.type==='video'?'video':'img','');pic.alt=obj.title;pic.src=obj.poster||obj.src;pic.loading='lazy';let wrap=el('figure','');wrap.append(pic);b.append(wrap,el('small',obj.category||'Hashflow Studios'),el('h3',obj.title+' ↗'));b.onclick=()=>showItem(obj);q('#works').append(b)});
-}else{
- q('#works').append(el('p','Selected Hashflow Studios work coming soon.'));
+const worksEl=q('#works');
+if(worksEl){
+ const empty=el('div','');empty.className='memberEmpty';
+ empty.append(el('small','Selected work'),el('h4','Coming soon.'),el('p','Curated case studies from Hashflow Studios will be published here soon.'));
+ worksEl.append(empty);
 }
 q('#dismiss').onclick=()=>q('dialog').close();q('dialog').onclose=()=>{q('dialog').classList.remove('teamModal');q('#view').replaceChildren()};
 const contactMeta=el('div','');contactMeta.className='contactMeta';
