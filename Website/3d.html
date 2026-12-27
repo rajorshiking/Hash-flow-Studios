@@ -827,7 +827,7 @@ function station(i,j){
  let [title,desc]=[sample.title,sample.description||''];
  modal(intro(rooms[i][1]+' &nbsp; / &nbsp; Selected work '+pad(j+1)+' of '+pad(total),title)+
  (sample.type==='video'?'<video id="art" controls playsinline></video>':'<img id="art" alt="">')+
- '<p>'+desc+'</p><div class="tools">'+(total>1?'<button class="pill" id="back">← Prev</button><button class="pill" id="change">Next →</button>':'')+'</div><br>'+cta('Discuss a project'));
+ '<p>'+desc+'</p><div class="tools">'+(sample.url?'<a class="pill" href="'+sample.url+'" target="_blank" rel="noopener noreferrer">Visit live site <span>↗</span></a>':'')+(total>1?'<button class="pill" id="back">← Prev</button><button class="pill" id="change">Next →</button>':'')+'</div><br>'+cta('Discuss a project'));
  $('art').src=sample.src;$('art').setAttribute('aria-label',title);
  if(total>1){$('back').onclick=()=>station(i,j-1);$('change').onclick=()=>station(i,j+1)}
  $('forward').onclick=()=>{go(8)}

@@ -14,6 +14,7 @@ function showItem(obj){
  d.classList.remove('teamModal');
  let media=el(obj.type==='video'?'video':'img','');media.src=obj.src;media.alt=obj.title;if(obj.type==='video'){media.controls=true;media.playsInline=true}
  frame.append(media);view.replaceChildren(frame,el('small',obj.category||'Hashflow Studios'),el('h3',obj.title),el('p',obj.description||''));
+ if(obj.url){let ext=el('a','Visit live site ↗');ext.className='button';ext.href=obj.url;ext.target='_blank';ext.rel='noopener noreferrer';ext.style.marginTop='18px';view.append(ext)}
  d.showModal();d.scrollTop=0;
 }
 services.forEach(([title,img,desc,tags,workKey],i)=>{

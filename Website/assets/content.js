@@ -160,9 +160,9 @@ const work={
   {title:"One campus, multiple opportunities",category:"Campaign & carousel",type:"image",src:"assets/team/ayush-campus.webp",description:"Visual campaign cover and carousel created for campus social media."}
  ],
  5:[
-  {title:"Student Career Guidance System",category:"EdTech · Web application",type:"image",src:"assets/team/arsalan-career.svg",description:"Interactive web flow helping students compare career paths using their interests, skills and academic profile."},
-  {title:"Women Micro-Business Booster",category:"Web concept · AI tools",type:"image",src:"assets/team/arsalan-booster.svg",description:"Practical digital guidance platform concept helping women-led small businesses plan growth and reach customers."},
-  {title:"episodic.io",category:"AI · Product interface",type:"image",src:"assets/team/arsalan-episodic.svg",description:"Product interface concept for an AI memory layer that carries context across websites and conversations."}
+  {title:"Interactive Card-Deck Portfolio",category:"Web design & interactive UI",type:"image",src:"assets/team/ayush-alternate.webp",url:"https://ayushchoubey.vercel.app/",description:"Editorial portfolio experience built around interactive card mechanics, kinetic typography and responsive storytelling."},
+  {title:"Cinematic 3D Gallery Portfolio",category:"Web design & 3D gallery",type:"image",src:"assets/team/sudip-uno.jpg",url:"https://sudipchakraborty.vercel.app/",description:"Dark cinematic showcase featuring an interactive 3D exhibition gallery, full-bleed film previews and editorial photography grids."},
+  {title:"Interactive Room Portfolio",category:"Web design & frontend",type:"image",src:"assets/team/web-room.webp",url:"https://arsalan-seraj.vercel.app/",description:"Playful spatial portfolio featuring an explorable desk scene, ambient audio controls and a 3D page-turning project journal."}
  ]
 };
 
@@ -170,6 +170,6 @@ const services=[
  ['Production','assets/team/sudip-uno.jpg','From the first shot list to the final frame, we plan and shoot brand stories, portraits and social content.',['Cinematography','Photography','Content creation'],2],
  ['Post-production','assets/team/ayush-vichaar.webp','We find the story in the footage, then shape its pacing, colour and motion for each platform.',['Video editing','Motion graphics'],3],
  ['Brand & design','assets/team/ayush-bts.webp','We turn your positioning into a visual system for launches, campaigns and everyday communication.',['Graphic design','Brand strategy'],4],
- ['Web development','assets/team/arsalan-career.svg','We design and build responsive sites that give your work a home and visitors a clear next step.',['Website design and development','Digital presence'],5],
+ ['Web development','assets/team/web-room.webp','We design and build responsive sites that give your work a home and visitors a clear next step.',['Website design and development','Digital presence'],5],
  ['Digital strategy','assets/hashflow.jpg','We audit your presence, study competitors and plan a publishing calendar around what your audience wants to learn.',['Personal branding','Social media management','Research and competitive intelligence'],null]
 ];
