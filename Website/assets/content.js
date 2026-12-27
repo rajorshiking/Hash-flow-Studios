@@ -111,6 +111,66 @@ const profile={
    portfolio:"https://arsalan-seraj.vercel.app/",
    projects:[
     {
+     title:"StageDriving — Ride Hub UI",
+     category:"UI/UX & product graphics · Figma",
+     src:"assets/team/arsalan-sd-ride.webp",
+     description:"Mobile app interfaces and brand illustrations helping concertgoers find or offer event rides across Italian cities."
+    },
+    {
+     title:"StageDriving — City Discovery",
+     category:"Mobile UI · Figma",
+     src:"assets/team/arsalan-sd-milan.webp",
+     description:"Interactive city discovery screen designed for browsing live event rides across popular destinations."
+    },
+    {
+     title:"Frames of Vision S2",
+     category:"Event branding & poster · Figma",
+     src:"assets/team/arsalan-aec-fov.webp",
+     description:"Flagship photography competition poster designed for the AEC Photography Club."
+    },
+    {
+     title:"Campus Chronicles",
+     category:"Social poster · Figma",
+     src:"assets/team/arsalan-aec-chronicles.webp",
+     description:"Freshers edition showcase poster built for the AEC Photography Club campaign."
+    },
+    {
+     title:"AEC Christmas Reel",
+     category:"Motion reel · Video",
+     src:"assets/team/arsalan-christmas.jpg",
+     description:"Holiday campus promo reel turning campus landmarks into festive visual storytelling."
+    },
+    {
+     title:"AEC Mascot Promo Reel",
+     category:"Motion reel · Video",
+     src:"assets/team/arsalan-lion.jpg",
+     description:"Campus mascot promo video produced for Asansol Engineering College."
+    },
+    {
+     title:"Santa Visited Campus",
+     category:"Instagram carousel · Figma",
+     src:"assets/team/arsalan-santa.webp",
+     description:"Multi-slide holiday Instagram carousel featuring snowy campus skyline storytelling."
+    },
+    {
+     title:"All Purpose Shoes Ad",
+     category:"Commercial ad design",
+     src:"assets/team/arsalan-shoes.jpg",
+     description:"Scroll-stopping commercial social ad creative built with bold contrast and clear promotion hierarchy."
+    },
+    {
+     title:"SPK Institute Banner",
+     category:"Social ad design",
+     src:"assets/team/arsalan-spk.jpg",
+     description:"Course admission banner creative designed for SPK Institute of Technology."
+    },
+    {
+     title:"Nasking Shampoo Logo",
+     category:"Logo & brand identity",
+     src:"assets/team/arsalan-nasking.jpg",
+     description:"Botanical brand identity logomark crafted for NA Innovation."
+    },
+    {
      title:"Student Career Guidance System",
      category:"EdTech · Web application",
      src:"assets/team/arsalan-career.svg",
@@ -153,11 +213,20 @@ const work={
  3:[
   {title:"Vichaar Verse",category:"Video editing · 00:36",type:"image",src:"assets/team/ayush-vichaar.webp",description:"Vertical split-screen highlights cut of the group discussion knockouts from semi-finals to the finale."},
   {title:"Kinetic Self-Portrait",category:"Motion graphics · 01:07",type:"image",src:"assets/team/ayush-intro.webp",description:"Beat-synced kinetic typography reel pairing crimson editorial framing on warm ivory with graphic motifs."},
-  {title:"Alternate Cut — UI Motion",category:"Motion graphics · 01:07",type:"image",src:"assets/team/ayush-alternate.webp",description:"Dark-mode alternate motion pass built around floating interface windows, luminous cards and fluid type."}
+  {title:"Alternate Cut — UI Motion",category:"Motion graphics · 01:07",type:"image",src:"assets/team/ayush-alternate.webp",description:"Dark-mode alternate motion pass built around floating interface windows, luminous cards and fluid type."},
+  {title:"AEC Christmas Reel",category:"Motion reel · Video",type:"image",src:"assets/team/arsalan-christmas.jpg",description:"Holiday campus promo reel turning campus landmarks into festive visual storytelling."},
+  {title:"AEC Mascot Promo Reel",category:"Motion reel · Video",type:"image",src:"assets/team/arsalan-lion.jpg",description:"Campus mascot promo video produced for Asansol Engineering College."}
  ],
  4:[
   {title:"Behind the Scene",category:"Graphic design",type:"image",src:"assets/team/ayush-bts.webp",description:"Editorial poster framing a videographer behind oversized photographic typography."},
-  {title:"One campus, multiple opportunities",category:"Campaign & carousel",type:"image",src:"assets/team/ayush-campus.webp",description:"Visual campaign cover and carousel created for campus social media."}
+  {title:"One campus, multiple opportunities",category:"Campaign & carousel",type:"image",src:"assets/team/ayush-campus.webp",description:"Visual campaign cover and carousel created for campus social media."},
+  {title:"StageDriving — Ride Hub UI",category:"UI/UX & product graphics",type:"image",src:"assets/team/arsalan-sd-ride.webp",description:"Mobile app interfaces and brand illustrations helping concertgoers find or offer event rides."},
+  {title:"Frames of Vision S2",category:"Event branding & poster",type:"image",src:"assets/team/arsalan-aec-fov.webp",description:"Flagship photography competition poster crafted with strong visual hierarchy."},
+  {title:"Campus Chronicles",category:"Social poster",type:"image",src:"assets/team/arsalan-aec-chronicles.webp",description:"Freshers edition showcase poster built for social storytelling."},
+  {title:"Santa Visited Campus",category:"Instagram carousel",type:"image",src:"assets/team/arsalan-santa.webp",description:"Multi-slide holiday Instagram carousel featuring snowy campus skyline storytelling."},
+  {title:"All Purpose Shoes Ad",category:"Commercial ad design",type:"image",src:"assets/team/arsalan-shoes.jpg",description:"Commercial social ad creative built with bold contrast and clear promotion hierarchy."},
+  {title:"SPK Institute Banner",category:"Social ad design",type:"image",src:"assets/team/arsalan-spk.jpg",description:"Course admission banner creative designed for high social readability."},
+  {title:"Nasking Shampoo Logo",category:"Logo & brand identity",type:"image",src:"assets/team/arsalan-nasking.jpg",description:"Botanical brand identity logomark crafted for packaging and digital presence."}
  ],
  5:[
   {title:"Interactive Card-Deck Portfolio",category:"Web design & interactive UI",type:"image",src:"assets/team/ayush-alternate.webp",url:"https://ayushchoubey.vercel.app/",description:"Editorial portfolio experience built around interactive card mechanics, kinetic typography and responsive storytelling."},
