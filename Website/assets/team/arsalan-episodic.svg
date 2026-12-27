@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="episodic.io">
+  <rect width="640" height="480" fill="#171411"/>
+  <rect x="24" y="24" width="592" height="432" fill="none" stroke="#e6bf7a" stroke-opacity=".22" stroke-width="1"/>
+  <g transform="translate(110 85) scale(2.8)" fill="none" stroke="#e6bf7a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M57 29V13h79v54h-14M56 23h80M36 45V30h82v53h-15M36 40h82M16 46h81v52H16zM16 56h81M22 51h1m5 0h1m5 0h1m8-16h1m5 0h1m13-17h1"/><path d="M57 78c-30-34-30 33 0 0s30 33 0 0zM12 17h12m-6-6v12m109 63v13m-6-6h12"/></g>
+  <text x="48" y="422" fill="#e6bf7a" font-family="Arial, sans-serif" font-size="11" letter-spacing="2.4">AI / PRODUCT INTERFACE</text>
+</svg>

@@ -105,9 +105,30 @@ const profile={
    ]
   },
   {
-   name:"Arsalan Siraj",
+   name:"Arsalan Seraj",
    role:"Team Member",
-   projects:[]
+   portrait:"assets/team/arsalan-portrait.png",
+   portfolio:"https://arsalan-seraj.vercel.app/",
+   projects:[
+    {
+     title:"Student Career Guidance System",
+     category:"EdTech · Web application",
+     src:"assets/team/arsalan-career.svg",
+     description:"Designed a way for students to compare career paths using their interests, skills and academic profile."
+    },
+    {
+     title:"Women Micro-Business Booster",
+     category:"Web concept · AI tools",
+     src:"assets/team/arsalan-booster.svg",
+     description:"Explored how women starting a small business can use AI to plan next steps, digital resources and customer outreach."
+    },
+    {
+     title:"episodic.io",
+     category:"AI · Product interface",
+     src:"assets/team/arsalan-episodic.svg",
+     description:"Mapped out an AI memory layer carrying context across websites and conversations, covering use cases and interface direction."
+    }
+   ]
   },
   {
    name:"Agnivh Mondal",
@@ -138,13 +159,17 @@ const work={
   {title:"Behind the Scene",category:"Graphic design",type:"image",src:"assets/team/ayush-bts.webp",description:"Editorial poster framing a videographer behind oversized photographic typography."},
   {title:"One campus, multiple opportunities",category:"Campaign & carousel",type:"image",src:"assets/team/ayush-campus.webp",description:"Visual campaign cover and carousel created for campus social media."}
  ],
- 5:[]
+ 5:[
+  {title:"Student Career Guidance System",category:"EdTech · Web application",type:"image",src:"assets/team/arsalan-career.svg",description:"Interactive web flow helping students compare career paths using their interests, skills and academic profile."},
+  {title:"Women Micro-Business Booster",category:"Web concept · AI tools",type:"image",src:"assets/team/arsalan-booster.svg",description:"Practical digital guidance platform concept helping women-led small businesses plan growth and reach customers."},
+  {title:"episodic.io",category:"AI · Product interface",type:"image",src:"assets/team/arsalan-episodic.svg",description:"Product interface concept for an AI memory layer that carries context across websites and conversations."}
+ ]
 };
 
 const services=[
  ['Production','assets/team/sudip-uno.jpg','From the first shot list to the final frame, we plan and shoot brand stories, portraits and social content.',['Cinematography','Photography','Content creation'],2],
  ['Post-production','assets/team/ayush-vichaar.webp','We find the story in the footage, then shape its pacing, colour and motion for each platform.',['Video editing','Motion graphics'],3],
  ['Brand & design','assets/team/ayush-bts.webp','We turn your positioning into a visual system for launches, campaigns and everyday communication.',['Graphic design','Brand strategy'],4],
- ['Web development','assets/hashflow.jpg','We design and build responsive sites that give your work a home and visitors a clear next step.',['Website design and development','Digital presence'],5],
+ ['Web development','assets/team/arsalan-career.svg','We design and build responsive sites that give your work a home and visitors a clear next step.',['Website design and development','Digital presence'],5],
  ['Digital strategy','assets/hashflow.jpg','We audit your presence, study competitors and plan a publishing calendar around what your audience wants to learn.',['Personal branding','Social media management','Research and competitive intelligence'],null]
 ];
