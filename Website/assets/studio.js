@@ -4,7 +4,7 @@ q('#toggle').onclick=()=>menu(!q('#nav').classList.contains('open'));q('header')
 addEventListener('keydown',e=>{if(e.key==='Escape')menu(false)});
 if(q('.cinema')){
  let n=0;
- const slides=[['assets/team/sudip-uno.jpg','Production','Short film frame by Hashflow Studios'],['assets/team/sudip-eduvibe.webp','Photography','Live event coverage by Hashflow Studios'],['assets/team/ayush-alternate.webp','Post-production','Motion graphics frame by Hashflow Studios']];
+ const slides=[['assets/light.webp','Production','Vintage film projector'],['assets/camera.webp','Photography','Camera and lenses'],['assets/edit.webp','Post-production','Video editing workstation']];
  function slide(d){n=(n+3+d)%3;const [src,t,alt]=slides[n];q('#slide').textContent='0'+(n+1)+'   /   03     '+t;q('.picture img').src=src;q('.picture img').alt=alt;q('.picture').classList.toggle('reverse',n!==0)}
  q('#prev').onclick=()=>slide(-1);q('#next').onclick=()=>slide(1)
 }
