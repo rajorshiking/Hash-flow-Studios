@@ -9,13 +9,13 @@ for(let name of fs.readdirSync('assets')){
 const css=read('assets/studio.css').replace('@import url("fonts.css");','').replace('url(hashflow.jpg)','url(ASSET{hashflow.jpg})');
 const source=read('assets/studio.js').replaceAll("'assets/'+src+'.webp'","files[src+'.webp']").replaceAll("'assets/'+img+'.webp'","files[img+'.webp']");
 let pages={};
-for(let name of ['index','dark','paper']){
+for(let name of ['index','3d','dark','paper']){
  let html=read(name+'.html').replace('<link rel="stylesheet" href="assets/studio.css">','<style>'+css+'</style>').replace('@import url("assets/fonts.css");','')
  .replace('</head>','<style>SHARED_FONTS</style></head>')
  .replace(/<script src="assets\/([^"]+)"><\/script>/g,(_,n)=>'<script>'+(n==='studio.js'?source:read('assets/'+n))+'</script>')
  .replaceAll(/assets\/([a-z0-9-]+\.(?:webp|svg|jpg))/g,'ASSET{$1}')
  .replace("'assets/lite'+i+'.webp'","files['lite'+i+'.webp']")
- .replaceAll(/href="(index|dark|paper)\.html"/g,'href="?view=$1"');
+ .replaceAll(/href="(index|3d|dark|paper)\.html"/g,'href="?view=$1"');
  pages[name]=html
 }
 const encode=obj=>JSON.stringify(obj).replaceAll('<','\\u003c');

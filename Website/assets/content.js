@@ -1,9 +1,121 @@
 // Editable studio information. Leave unpublished fields empty.
-const profile={email:"",booking:"",instagram:"",people:[
- {name:"Ayush Choubey",role:"CEO"},{name:"Rajorshi Mukherjee",role:"Co-founder"},
- {name:"Sudip Chakaraborty",role:"Co-founder"},{name:"Arsalan Siraj",role:"Team Member"},
- {name:"Agnivh Mondal",role:"Team Member"}
-]};
+const profile={
+ email:"hashflowstudio@gmail.com",
+ booking:"",
+ instagram:"https://www.instagram.com/hashflowstudio?avpt=ODB6dXVsYnlubXNq",
+ instagramHandle:"@hashflowstudio",
+ people:[
+  {
+   name:"Ayush Choubey",
+   role:"CEO",
+   portrait:"assets/team/ayush-portrait.webp",
+   portfolio:"https://ayushchoubey.vercel.app/",
+   projects:[
+    {
+     title:"Behind the Scene",
+     category:"Graphic design",
+     src:"assets/team/ayush-bts.webp",
+     description:"Editorial poster framing a videographer behind oversized photographic typography."
+    },
+    {
+     title:"One campus, multiple opportunities",
+     category:"Campus carousel",
+     src:"assets/team/ayush-campus.webp",
+     description:"Visual campaign cover and carousel created for Asansol Engineering College social media."
+    },
+    {
+     title:"Vichaar Verse",
+     category:"Video editing · 00:36",
+     src:"assets/team/ayush-vichaar.webp",
+     description:"Vertical split-screen highlights cut of the group discussion knockouts from semi-finals to the finale."
+    },
+    {
+     title:"Kinetic Self-Portrait",
+     category:"Motion graphics · 01:07",
+     src:"assets/team/ayush-intro.webp",
+     description:"Beat-synced kinetic typography reel pairing crimson editorial framing on warm ivory with graphic motifs."
+    },
+    {
+     title:"Alternate Cut — UI Motion",
+     category:"Motion graphics · 01:07",
+     src:"assets/team/ayush-alternate.webp",
+     description:"Dark-mode alternate motion pass built around floating interface windows, luminous cards and fluid type."
+    }
+   ]
+  },
+  {
+   name:"Rajorshi Mukherjee",
+   role:"Co-founder",
+   projects:[]
+  },
+  {
+   name:"Sudip Chakaraborty",
+   role:"Co-founder",
+   portrait:"assets/team/sudip-portrait.webp",
+   portfolio:"https://sudipchakraborty.vercel.app/",
+   projects:[
+    {
+     title:"UNO",
+     category:"Short film · Management Head",
+     src:"assets/team/sudip-uno.jpg",
+     description:"Featured short film production combining narrative framing, lighting direction and on-set management."
+    },
+    {
+     title:"Shubho Agomon ’26",
+     category:"Event coverage · Videography",
+     src:"assets/team/sudip-agomon.webp",
+     description:"Official freshers’ welcome photography and reels capturing live music, dance and Abir Chatterjee’s guest appearance."
+    },
+    {
+     title:"EduVibe 2026",
+     category:"Event photography & reels",
+     src:"assets/team/sudip-eduvibe.webp",
+     description:"Full coverage from speaking rounds to awards ceremony for 600+ attendees at Asansol Engineering College."
+    },
+    {
+     title:"By the River",
+     category:"Photography",
+     src:"assets/team/sudip-river.webp",
+     description:"Documentary photography series studying natural light, reflection and quiet movement along the water."
+    },
+    {
+     title:"First Light",
+     category:"Photography",
+     src:"assets/team/sudip-light.webp",
+     description:"Portrait and natural-light frame study capturing the shift into morning tone."
+    },
+    {
+     title:"Passing Through",
+     category:"Street photography",
+     src:"assets/team/sudip-passing.webp",
+     description:"Candid street composition built around leading paths, silhouettes and fleeting moments."
+    },
+    {
+     title:"After Dark",
+     category:"Photography",
+     src:"assets/team/sudip-red.webp",
+     description:"Low-light night frame exploring colour contrast under artificial illumination."
+    },
+    {
+     title:"Signals",
+     category:"Photography",
+     src:"assets/team/sudip-bank.webp",
+     description:"Urban observation capturing stillness, streetlights and everyday geometry."
+    }
+   ]
+  },
+  {
+   name:"Arsalan Siraj",
+   role:"Team Member",
+   projects:[]
+  },
+  {
+   name:"Agnivh Mondal",
+   role:"Team Member",
+   projects:[]
+  }
+ ]
+};
 // Set a station's work to an array of {title,src,type:"image"|"video",description}.
 // The built-in visual studies are displayed only when work is empty.
 const work={2:[],3:[],4:[],5:[]};
