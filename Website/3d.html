@@ -106,6 +106,43 @@ dialog.wide{width:min(940px,100%)}.memberTop{display:flex;align-items:center;gap
 .memberGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px;margin:20px 0 26px;contain:layout style}.memberCard{background:#151310;border:1px solid #ffffff22;overflow:hidden;transform:translate3d(0,0,0);transition:transform .36s cubic-bezier(.22,1,.36,1),border-color .28s ease;animation:cardIn .4s cubic-bezier(.22,1,.36,1) both;animation-delay:calc(var(--i,0) * 45ms)}.memberCard:hover{transform:translate3d(0,-4px,0);border-color:var(--gold)}.memberCard .thumb{aspect-ratio:4/3;overflow:hidden;background:#1e1b17}.memberCard .thumb img{width:100%;height:100%;object-fit:cover;display:block;transform:translate3d(0,0,0) scale(1);transition:transform .5s cubic-bezier(.22,1,.36,1);will-change:transform}.memberCard:hover .thumb img{transform:translate3d(0,0,0) scale(1.045)}.memberCard .meta{padding:14px 15px 16px}.memberCard small{display:block;font:500 10px/1.3 Studio,Arial,sans-serif;letter-spacing:.17em;text-transform:uppercase;color:var(--gold)}.memberCard h3{margin:6px 0 7px;font:400 clamp(20px,2vw,24px)/1.18 var(--display);color:var(--paper)}.memberCard p{margin:0;font-size:13px;line-height:1.48;color:#c8c2b7}@keyframes cardIn{from{opacity:0;transform:translate3d(0,14px,0)}to{opacity:1;transform:translate3d(0,0,0)}}
 .memberEmpty{padding:46px 22px;text-align:center;border:1px dashed #ffffff33;margin:16px 0 26px}.memberEmpty h3{font:400 clamp(28px,3.6vw,42px)/1.1 var(--display);margin:10px 0 10px}.memberEmpty p{margin:0 auto}
 .contactMeta{display:flex;flex-wrap:wrap;gap:14px 26px;margin:18px 0 24px;padding:14px 0;border-top:1px solid #ffffff20;border-bottom:1px solid #ffffff20}.contactLink{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--paper);transition:color .25s ease}.contactLink span{font:500 10px/1 Studio,Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}.contactLink:hover{color:var(--gold)}
+.deck{margin:20px 0 24px;user-select:none}
+.deckViewport{position:relative;overflow:hidden;border:1px solid #e7c98b38;background:#14120f;touch-action:pan-y;cursor:grab}
+.deckViewport:active{cursor:grabbing}
+.deckTrack{display:flex;will-change:transform;transition:transform .72s cubic-bezier(.22,1,.36,1)}
+.deckTrack.dragging{transition:none}
+.deckSlide{flex:0 0 100%;min-width:100%}
+.deckCard{display:grid;grid-template-columns:1.18fr 1fr;min-height:clamp(280px,42vh,410px)}
+.deckMedia{position:relative;overflow:hidden;background:#1b1814}
+.deckMedia img,.deckMedia video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transform:translate3d(0,0,0) scale(1);transition:transform 4.2s cubic-bezier(.22,1,.36,1);will-change:transform;pointer-events:none}
+.deckSlide.isActive .deckMedia img{transform:translate3d(0,0,0) scale(1.045)}
+.deckBody{display:flex;flex-direction:column;justify-content:center;padding:clamp(20px,3vw,36px);gap:10px}
+.deckBody small{font:500 10px/1.3 Studio,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.deckBody h3{font:400 clamp(26px,3.1vw,40px)/1.08 var(--display);letter-spacing:-.035em;color:var(--paper);margin:0}
+.deckBody p{font-size:14px;line-height:1.58;color:#c8c2b7;margin:4px 0 10px;max-width:42ch}
+.deckBody .pill{width:fit-content;min-height:40px;padding:0 20px;font-size:10px;margin-top:4px}
+.deckCard.isText{grid-template-columns:1fr;min-height:clamp(230px,32vh,320px);background:linear-gradient(135deg,#18140f,#110f0d)}
+.deckCard.isText .deckBody{padding:clamp(28px,4.5vw,52px);max-width:64ch}
+.deckCard.isText .deckBody h3{font-size:clamp(32px,4.2vw,54px)}
+.deckCard.isText .deckStep{font:400 13px/1 Studio,Arial,sans-serif;letter-spacing:.24em;color:var(--gold);opacity:.85}
+.deckProgress{position:relative;height:2px;background:#ffffff14;overflow:hidden}
+.deckProgress i{display:block;height:100%;width:100%;background:var(--gold);transform-origin:left center;transform:scaleX(0)}
+.deck.isPlaying .deckProgress i{animation:deckFill var(--dur,3800ms) linear forwards}
+@keyframes deckFill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.deckControls{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:16px}
+.deckBtns{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.deckBtns .pill{min-height:38px;padding:0 16px;font-size:10px;letter-spacing:.16em}
+.deckBtns .pill.active{background:var(--gold);color:#110d06}
+.deckCounter{font:500 11px/1 Studio,Arial,sans-serif;letter-spacing:.2em;color:var(--gold);font-variant-numeric:tabular-nums}
+.deckThumbs{display:flex;gap:10px;margin-top:14px;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin;scrollbar-color:#e7c98b55 transparent}
+.deckThumb{flex:0 0 auto;width:82px;height:56px;border:1px solid #ffffff26;overflow:hidden;position:relative;opacity:.52;transform:translate3d(0,0,0);transition:opacity .28s ease,border-color .28s ease,transform .28s cubic-bezier(.22,1,.36,1);background:#1b1814}
+.deckThumb img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+.deckThumb:hover{opacity:.88;border-color:#e7c98b88}
+.deckThumb.isActive{opacity:1;border-color:var(--gold);transform:translate3d(0,-2px,0)}
+.deckThumb.isLabel{width:auto;min-width:96px;height:38px;padding:0 14px;display:grid;place-items:center;font:500 10px/1 Studio,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--paper)}
+.deckThumb.isLabel.isActive{background:var(--gold);color:#110d06}
+@media(max-width:740px){.deckCard{grid-template-columns:1fr;min-height:0}.deckMedia{aspect-ratio:16/10;position:relative}.deckBody{padding:18px 18px 22px}.deckThumb{width:68px;height:48px}}
+@media(prefers-reduced-motion:reduce){.deckTrack,.deckMedia img,.deckThumb{transition:none!important}.deck.isPlaying .deckProgress i{animation:none!important}}
 </style></head>
 <body><main id="stage">
 <canvas id="scene" aria-hidden="true"></canvas><canvas id="still" hidden aria-hidden="true"></canvas><div id="veil"></div>
@@ -761,9 +798,10 @@ function setLite(on){
 }
 
 const dialog=$('dialog'),panelEl=$('panel');
-let openedAt,returnFocus;
+let openedAt,returnFocus,deckTimer=null;
+function stopDeck(){if(deckTimer){clearInterval(deckTimer);deckTimer=null}}
 function modal(html,full=false,wide=false){
- clearTimeout(idle);
+ clearTimeout(idle);stopDeck();
  if(!dialog.open){openedAt=performance.now();returnFocus=document.activeElement;paused=true}
  cancelAnimationFrame(modalFrame);dialog.classList.toggle('full',full);dialog.classList.toggle('wide',wide);panelEl.innerHTML=html;
  if(!dialog.open)dialog.showModal();
@@ -771,13 +809,55 @@ function modal(html,full=false,wide=false){
 }
 function closeModal(){
  if(!dialog.open)return;
- cancelAnimationFrame(modalFrame);dialog.classList.remove('wide');dialog.close();panelEl.replaceChildren();
+ stopDeck();cancelAnimationFrame(modalFrame);dialog.classList.remove('wide');dialog.close();panelEl.replaceChildren();
  if(anim)anim.start+=performance.now()-openedAt;
  paused=false;dirty=true;returnFocus?.focus({preventScroll:true})
 }
 dialog.oncancel=e=>{e.preventDefault();closeModal()};
 dialog.onclick=e=>{if(e.target===dialog&&e.clientX<dialog.getBoundingClientRect().left)closeModal()};
 $('close').onclick=closeModal;
+function attachDeck(total,startIdx,dur,onChange){
+ const deck=panelEl.querySelector('.deck');if(!deck||total<1)return;
+ const track=deck.querySelector('.deckTrack'),vp=deck.querySelector('.deckViewport');
+ const slides=[...deck.querySelectorAll('.deckSlide')],thumbs=[...deck.querySelectorAll('.deckThumb')];
+ const counter=deck.querySelector('.deckCounter'),toggle=deck.querySelector('[data-deck-toggle]');
+ const prevBtn=deck.querySelector('[data-deck-prev]'),nextBtn=deck.querySelector('[data-deck-next]');
+ const bar=deck.querySelector('.deckProgress i');
+ let idx=startIdx%total,playing=total>1&&!reduced,hover=false,dragging=false,sx=0,dx=0;
+ deck.style.setProperty('--dur',dur+'ms');
+ function restartBar(){if(!bar)return;bar.style.animation='none';void bar.offsetWidth;bar.style.animation=''}
+ function render(){
+  track.style.transform='translate3d('+(-idx*100)+'%,0,0)';
+  slides.forEach((s,k)=>s.classList.toggle('isActive',k===idx));
+  thumbs.forEach((t,k)=>{
+   const on=k===idx;t.classList.toggle('isActive',on);t.setAttribute('aria-pressed',String(on));
+   if(on)t.scrollIntoView({behavior:reduced?'auto':'smooth',inline:'center',block:'nearest'});
+  });
+  if(counter)counter.textContent=pad(idx+1)+' / '+pad(total);
+  if(onChange)onChange(idx);
+ }
+ function syncPlay(){
+  stopDeck();
+  const active=playing&&!hover&&!dragging&&total>1;
+  deck.classList.toggle('isPlaying',active);
+  if(toggle){toggle.textContent=playing?'Pause':'Auto';toggle.classList.toggle('active',!playing);toggle.setAttribute('aria-pressed',String(!playing))}
+  if(active){restartBar();deckTimer=setInterval(()=>{idx=(idx+1)%total;render();restartBar()},dur)}
+ }
+ function goTo(n){idx=(n+total)%total;render();syncPlay()}
+ if(prevBtn)prevBtn.onclick=()=>goTo(idx-1);
+ if(nextBtn)nextBtn.onclick=()=>goTo(idx+1);
+ if(toggle)toggle.onclick=()=>{playing=!playing;syncPlay()};
+ thumbs.forEach((t,k)=>t.onclick=()=>goTo(k));
+ deck.addEventListener('pointerenter',()=>{hover=true;syncPlay()});
+ deck.addEventListener('pointerleave',()=>{hover=false;syncPlay()});
+ deck.addEventListener('focusin',e=>{if(e.target.closest('a,button')&&e.target!==toggle){hover=true;syncPlay()}});
+ deck.addEventListener('focusout',()=>{hover=false;syncPlay()});
+ vp.onpointerdown=e=>{if(e.target.closest('a,button')||total<2)return;dragging=true;sx=e.clientX;dx=0;track.classList.add('dragging');vp.setPointerCapture(e.pointerId);syncPlay()};
+ vp.onpointermove=e=>{if(!dragging)return;dx=e.clientX-sx;const pct=(dx/Math.max(1,vp.clientWidth))*100;track.style.transform='translate3d('+(-idx*100+pct)+'%,0,0)'};
+ const endDrag=()=>{if(!dragging)return;dragging=false;track.classList.remove('dragging');if(abs(dx)>52)goTo(idx+(dx<0?1:-1));else{render();syncPlay()}dx=0};
+ vp.onpointerup=endDrag;vp.onpointercancel=endDrag;
+ render();syncPlay();
+}
 function nav(plan=false){
  const order=plan?[8,7,6,4,5,2,3,1,0]:rooms.map((r,i)=>i);
  modal('<div class="eyebrow">'+(plan?'House of Hashflow':'Explore the studio')+'</div>'+(plan?'<h2>Floor <em>plan.</em></h2>':'')+'<div class="'+(plan?'plan':'')+'">'+order.map(i=>'<button data-room="'+i+'" class="'+(plan?'':'entry ')+(cur===i?'active':'')+'"><small>'+pad(i)+'</small> '+rooms[i][0]+'</button>').join('')+'</div>'+(plan?'<p>Choose a workstation to move there.</p>':'<div class="viewlinks"><a href="index.html">Standard site ↗</a><a href="paper.html">Light website ↗</a></div>'),!plan);
@@ -810,32 +890,29 @@ function details(i){
  $('forward').onclick=()=>go(8)
  }else if(i===8)brief()
 }
-const studies=[
- [['Last light','A slow pan across the ridgeline at sunset. A studio exercise using illustrative photography.'],['On location','A second composition uses a distant photographer to give the landscape a sense of scale.']],
- [['Warm grade','An animated timeline breaks the shot into cuts. The monitor follows the landscape as the playhead moves.'],['Cool grade','A cooler landscape and a new sequence on the timeline.']],
- [['Form','A poster study in scale. The tight black lettering cuts across a vermilion circle.'],['Pace','A second print in the series. Blue and ivory shift the emphasis to the rhythm of the lines.']],
- [['Daybreak','A landscape journal concept. Open the next entry to change the art direction and cover.'],['Nightfall','The evening edition keeps the navigation in place as the palette and title change.']]
-];
-function station(i,j){
+function station(i,j=0){
  const items=work[i]||[],real=items.length>0,total=items.length;
  if(!real){
   modal(intro(rooms[i][1],'Selected <em>work.</em>')+'<div class="memberEmpty"><div class="eyebrow" style="justify-content:center">'+rooms[i][2]+'</div><h3>Coming soon.</h3><p>Selected Hashflow Studios work for this discipline will be published here soon.</p></div>'+cta('Discuss a project'));
   $('forward').onclick=()=>{go(8)};
   return;
  }
- j=(j+total)%total;choices[i]=j;let sample=items[j];
- let [title,desc]=[sample.title,sample.description||''];
- modal(intro(rooms[i][1]+' &nbsp; / &nbsp; Selected work '+pad(j+1)+' of '+pad(total),title)+
- (sample.type==='video'?'<video id="art" controls playsinline></video>':'<img id="art" alt="">')+
- '<p>'+desc+'</p><div class="tools">'+(sample.url?'<a class="pill" href="'+sample.url+'" target="_blank" rel="noopener noreferrer">Visit live site <span>↗</span></a>':'')+(total>1?'<button class="pill" id="back">← Prev</button><button class="pill" id="change">Next →</button>':'')+'</div><br>'+cta('Discuss a project'));
- $('art').src=sample.src;$('art').setAttribute('aria-label',title);
- if(total>1){$('back').onclick=()=>station(i,j-1);$('change').onclick=()=>station(i,j+1)}
+ const start=(j+total)%total;choices[i]=start;
+ const slides=items.map((w,k)=>'<div class="deckSlide'+(k===start?' isActive':'')+'"><article class="deckCard"><div class="deckMedia">'+(w.type==='video'?'<video src="'+w.src+'" controls playsinline></video>':'<img src="'+w.src+'" alt="'+w.title+'" decoding="async">')+'</div><div class="deckBody"><small>'+(w.category||rooms[i][2])+'</small><h3>'+w.title+'</h3>'+(w.description?'<p>'+w.description+'</p>':'')+(w.url?'<a class="pill" href="'+w.url+'" target="_blank" rel="noopener noreferrer">Visit live site <span>↗</span></a>':'')+'</div></article></div>').join('');
+ const thumbs=total>1?'<div class="deckThumbs" aria-label="Choose work">'+items.map((w,k)=>'<button type="button" class="deckThumb'+(k===start?' isActive':'')+'" aria-label="'+w.title+'"><img src="'+w.src+'" alt="" loading="lazy"></button>').join('')+'</div>':'';
+ const controls=total>1?'<div class="deckControls"><div class="deckBtns"><button type="button" class="pill" data-deck-prev>← Prev</button><button type="button" class="pill" data-deck-next>Next →</button><button type="button" class="pill" data-deck-toggle aria-pressed="false">Pause</button></div><span class="deckCounter">'+pad(start+1)+' / '+pad(total)+'</span></div>':'';
+ modal(intro(rooms[i][1]+' &nbsp; / &nbsp; Hashflow Studios',rooms[i][0]+'.')+'<div class="deck"><div class="deckViewport"><div class="deckTrack">'+slides+'</div></div><div class="deckProgress"><i></i></div>'+controls+thumbs+'</div>'+cta('Discuss a project'),false,true);
+ attachDeck(total,start,3800,idx=>{choices[i]=idx});
  $('forward').onclick=()=>{go(8)}
 }
-function processStep(i){
+function processStep(i=0){
  const steps=[['Audit','Research and competitive intelligence','We begin with a 12-phase audit of your digital presence. We benchmark ten competitors, look at the questions your audience asks and identify the gaps in how your brand is positioned.'],['Strategy','Personal branding and brand strategy','Which subjects do you want to be known for? We turn that answer into a point of view, three signature series and a bank of 100+ content ideas.'],['Execution','Content creation and publishing','We map the ideas onto a 90-day roadmap. Scripts, shoots, edits, graphics and publishing dates sit on one calendar.'],['Growth','Social media management','We review what people watch, save and ask about. Those responses shape the next round of work.']];
- modal(intro('Conference room &nbsp; / &nbsp; '+pad(i+1)+' of 04',steps[i][0]+'.')+'<h3>'+steps[i][1]+'</h3><p>'+steps[i][2]+'</p><div class="tools">'+steps.map(([s],j)=>'<button class="pill '+(i===j?'active':'')+'" data-phase="'+j+'">'+s+'</button>').join('')+'</div><br>'+cta('Meet the team'));
- panelEl.querySelectorAll('[data-phase]').forEach(el=>el.onclick=()=>processStep(+el.dataset.phase));
+ const start=(i+steps.length)%steps.length;
+ const slides=steps.map(([label,heading,desc],k)=>'<div class="deckSlide'+(k===start?' isActive':'')+'"><article class="deckCard isText"><div class="deckBody"><span class="deckStep">'+pad(k+1)+' / '+pad(steps.length)+'</span><h3>'+label+'.</h3><small>'+heading+'</small><p>'+desc+'</p></div></article></div>').join('');
+ const tabs='<div class="deckThumbs" aria-label="Choose phase">'+steps.map(([label],k)=>'<button type="button" class="deckThumb isLabel'+(k===start?' isActive':'')+'">'+label+'</button>').join('')+'</div>';
+ const controls='<div class="deckControls"><div class="deckBtns"><button type="button" class="pill" data-deck-prev>← Prev</button><button type="button" class="pill" data-deck-next>Next →</button><button type="button" class="pill" data-deck-toggle aria-pressed="false">Pause</button></div><span class="deckCounter">'+pad(start+1)+' / '+pad(steps.length)+'</span></div>';
+ modal(intro('Conference room &nbsp; / &nbsp; Our process','How we <em>work.</em>')+'<div class="deck"><div class="deckViewport"><div class="deckTrack">'+slides+'</div></div><div class="deckProgress"><i></i></div>'+controls+tabs+'</div>'+cta('Meet the team'),false,true);
+ attachDeck(steps.length,start,4200);
  $('forward').onclick=()=>go(7)
 }
 let draft={};
